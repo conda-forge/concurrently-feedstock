@@ -1,5 +1,5 @@
 context:
-  version: "10.0.7"
+  version: "10.1.0"
 
 package:
   name: concurrently
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/concurrently/-/concurrently-${{ version }}.tgz
-  sha256: bf9b9be812731e5a436a97d309167d76766f8503361a096d842e1e112e97b3b9
+  sha256: 2367ba70fe863aaecbb6d471ebf9b6f2105c26025eb7fa949e57b1408d16df50
 
 build:
   number: 0
